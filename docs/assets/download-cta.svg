@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="68" viewBox="0 0 380 68" fill="none">
+  <defs>
+    <linearGradient id="dlBg" x1="0" y1="0" x2="380" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C19"/>
+      <stop offset="55%" stop-color="#0E1715"/>
+      <stop offset="100%" stop-color="#09110F"/>
+    </linearGradient>
+    <linearGradient id="dlBorder" x1="0" y1="0" x2="380" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="dlOrb" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="378" height="66" rx="33" fill="url(#dlBg)" stroke="url(#dlBorder)" stroke-width="1.5"/>
+  <rect x="4" y="4" width="372" height="60" rx="30" fill="#0B1311" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <line x1="46" y1="4.5" x2="334" y2="4.5" stroke="rgba(255,255,255,0.22)" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Apple Icon -->
+  <g transform="translate(26, 20)" fill="#F2F6F8">
+    <path d="M16.6 13.7c0-2.8 2.3-4.2 2.4-4.3-1.3-1.9-3.4-2.2-4.1-2.2-1.7-.2-3.4 1-4.3 1-.9 0-2.3-1-3.7-1-1.9 0-3.7 1.1-4.7 2.8-2 3.5-.5 8.7 1.4 11.5 1 1.4 2.1 2.9 3.6 2.9 1.4-.1 2-.9 3.7-.9 1.7 0 2.2.9 3.7.9 1.6 0 2.5-1.4 3.5-2.8 1.1-1.6 1.5-3.2 1.6-3.3-.1-.1-3.1-1.2-3.1-4.6zM13.8 5.4c.8-1 1.3-2.3 1.2-3.6-1.2.1-2.6.8-3.4 1.7-.7.8-1.4 2.2-1.2 3.5 1.3.1 2.6-.6 3.4-1.6z"/>
+  </g>
+
+  <text x="64" y="31" fill="#F2F6F8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Avenir Next', sans-serif" font-size="16" font-weight="650" letter-spacing="-0.25">Download Watusi 3 for macOS</text>
+  <text x="64" y="49" fill="#8FA3AE" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Avenir Next', sans-serif" font-size="11.5" font-weight="500">Apple Silicon · .dmg (WhatsApp 26.46.74)</text>
+
+  <!-- Button-in-Button Trailing Emerald Orb -->
+  <g transform="translate(324, 12)">
+    <circle cx="22" cy="22" r="22" fill="url(#dlOrb)"/>
+    <circle cx="22" cy="22" r="21.25" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+    <path d="M22 14.5v12.5m0 0l-4.5-4.5m4.5 4.5l4.5-4.5M16 29.5h12" stroke="#06281E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
