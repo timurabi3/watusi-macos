@@ -5,13 +5,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/timurabi3/watusi-macos/releases/latest/download/WhatsApp-Watusi-3-macOS-arm64.dmg">
-    <img src="docs/assets/download-cta.svg" alt="Download Watusi 3 for macOS (.dmg)" height="64" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/timurabi3/watusi-macos/releases/latest">
-    <img src="docs/assets/release-cta.svg" alt="Release v1.0.0 — Notes and SHA-256" height="64" />
-  </a>
+  <a href="https://github.com/timurabi3/watusi-macos/releases/latest/download/WhatsApp-Watusi-3-macOS-arm64.dmg"><img src="docs/assets/download-cta.svg" alt="Download Watusi 3 for macOS (.dmg)" height="64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/timurabi3/watusi-macos/releases/latest"><img src="docs/assets/release-cta.svg" alt="Release v1.0.0 — Notes and SHA-256" height="64" /></a>
 </p>
 
 <p>
@@ -263,7 +257,5 @@ make build-app
 - **License**: Released under the [MIT License](LICENSE).
 
 <p align="center">
-  <a href="https://donate.stripe.com/cNifZibO34pb4hH2cs4Ja00">
-    <img src="docs/assets/coffee-cta.svg" alt="Buy Me a Coffee — Donate via Stripe Checkout" height="52" />
-  </a>
+  <a href="https://donate.stripe.com/cNifZibO34pb4hH2cs4Ja00"><img src="docs/assets/coffee-cta.svg" alt="Buy Me a Coffee — Donate via Stripe Checkout" height="52" /></a>
 </p>
