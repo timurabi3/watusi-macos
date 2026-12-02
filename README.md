@@ -13,6 +13,10 @@
 </p>
 
 <p>
+  Shout-out to the real <a href="https://fouadraheb.com/apps/watusi"><b>Watusi 3</b></a> by <a href="https://github.com/FouadRaheb"><b>Fouad Raheb</b></a> — the original WhatsApp tweak for iOS. All credit for Watusi goes to him; this repo brings its feature set to the Mac.
+</p>
+
+<p>
   <a href="#see-watusi-3-in-action">See It in Action</a> &nbsp;·&nbsp;
   <a href="#10-native-desktop-power-tools">Power Tools</a> &nbsp;·&nbsp;
   <a href="#install-in-15-seconds">Install (.dmg)</a> &nbsp;·&nbsp;
@@ -252,7 +256,7 @@ make build-app
 
 ## Credits & Support
 
-- **Original Watusi 3 / Watusi for iOS**: Created by **Fouad Raheb** ([fouadraheb.com/apps/watusi](https://fouadraheb.com/apps/watusi)).
+- **Original Watusi 3 / Watusi for iOS**: Created by **Fouad Raheb** ([@FouadRaheb](https://github.com/FouadRaheb) · [fouadraheb.com/apps/watusi](https://fouadraheb.com/apps/watusi)).
 - **macOS Catalyst Port**: Built by **timurabi3** ([github.com/timurabi3](https://github.com/timurabi3)).
 - **License**: Released under the [MIT License](LICENSE).
 
