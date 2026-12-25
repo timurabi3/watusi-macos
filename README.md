@@ -114,9 +114,11 @@ Every utility lives directly inside Watusi 3 Settings as a native Mac Catalyst c
 
 ### One-line install (macOS Apple Silicon)
 
-Downloads the latest `WhatsApp-Watusi-3-macOS-arm64.dmg`, installs **WhatsApp Watusi.app** into `/Applications`, clears Gatekeeper quarantine, and opens it:
-
 ```bash
+# Homebrew
+brew install --cask timurabi3/tap/whatsapp-watusi
+
+# Or curl (no Homebrew required)
 curl -fsSL https://raw.githubusercontent.com/timurabi3/watusi-macos/main/install.sh | bash
 ```
 
