@@ -53,8 +53,16 @@ class InstallerTests(unittest.TestCase):
         self.stub("curl", r"""
 url=""
 output=""
+budget=0
+connect=0
+speed=0
+window=0
 while (( $# )); do
     case "$1" in
+      --max-time) budget="$2"; shift ;;
+      --connect-timeout) connect="$2"; shift ;;
+      --speed-limit) speed="$2"; shift ;;
+      --speed-time) window="$2"; shift ;;
       -o) output="$2"; shift ;;
       https://*) url="$1" ;;
     esac
@@ -66,6 +74,15 @@ if [[ "$url" == https://api.github.com/* ]]; then
     exit
 fi
 echo "$url" >> "$HOME/urls"
+if [[ -n "${SLOW_TRANSFER:-}" ]]; then
+    # Model a large file on a slow link without waiting for a real download.
+    (( budget >= 3600 && budget <= 10800 && connect > 0 && connect <= 30 )) || exit 28
+    (( speed >= 1 && speed <= 1024 && window >= 30 && window <= 90 )) || exit 28
+fi
+if [[ -n "${STALL:-}" ]]; then
+    printf 'partial' > "$output"
+    exit 28
+fi
 if [[ -n "${PAUSE_DOWNLOAD:-}" ]]; then
     touch "$HOME/downloading"
     while [[ ! -e "$HOME/release" ]]; do sleep 0.05; done
@@ -133,6 +150,21 @@ fi
         self.assertTrue((self.dest / "Contents/Info.plist").is_file())
         if ASSET.endswith(".dmg"):
             self.assertTrue((self.root / "detached").exists())
+
+    def test_slow_download_has_room_to_finish_and_a_stall_limit(self):
+        result = self.install(SLOW_TRANSFER="1")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertTrue((self.dest / "Contents/Info.plist").is_file())
+
+    def test_partial_download_keeps_the_old_app_and_releases_the_lock(self):
+        self.assert_installs()
+        (self.dest / "keep").touch()
+        (self.root / "unpacked").unlink()
+        result = self.install(STALL="1")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse((self.root / "unpacked").exists())
+        self.assertTrue((self.dest / "keep").is_file())
+        self.assert_installs()
 
     def test_install_then_keep_previous_bundle(self):
         self.assert_installs()

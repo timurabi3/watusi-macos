@@ -104,7 +104,9 @@ except (ValueError, KeyError, TypeError, AttributeError):
 fi
 
 echo "Downloading ${APP_NAME}..."
-curl -q -fsSL --proto '=https' --max-time 180 "$URL" -o "$TMP/download"
+# Allow a slow download to finish, but abort a prolonged stall.
+curl -q -fsSL --proto '=https' --connect-timeout 20 \
+  --speed-limit 1024 --speed-time 60 --max-time 7200 "$URL" -o "$TMP/download"
 if command -v sha256sum >/dev/null 2>&1; then
   computed="$(sha256sum < "$TMP/download")"
 else
